@@ -318,151 +318,58 @@ window.addEventListener("unhandledrejection",function(ev){
 
 /* ============ PROGRAMMA ============ */
 
-function lowerA(){
+function upperWarm(){
+  return [{n:"Face pull elastico + rotazione esterna",p:"2×15",r:"30\"",warm:true,
+    h:"Attivazione, non allenamento. Leggero: prepara extrarotatori e controllo scapolare."}];
+}
+
+function upperMon(){
+  return upperWarm().concat([
+    {n:"Lateral raise A",p:"4×12–16",r:"60\"",
+      h:"PRIORITÀ — primo esercizio, da fresco. Inclinati avanti 10–15°, fermati appena sopra l'orizzontale. Manubrio spinto in fondo al palmo contro la base del pollice, e non stringere: deve solo non cadere. Se il polso si stanca prima del deltoide, sei a troppe ripetizioni — sali di peso e torna a 12."},
+    {n:"Panca inclinata 30° · A pesante",p:"4×6–8",r:"2–3'",
+      h:"Sali dritto, senza far convergere i manubri: la tensione resta costante fino in cima. Prendili dalla panca o dalle cosce, mai da terra. RIR 1–2, mai a cedimento."},
+    {g:"B1",n:"Trazioni neutre · A",p:"3×5–8",r:"90\" poi B2",
+      h:"Ripetizioni fisse, non massimali. Quando chiudi 8 su tutte le serie, aggiungi 2,5 kg di zavorra."},
+    {g:"B2",n:"Estensioni tricipiti overhead EZ",p:"3×10–12",r:"90\" poi B1",
+      h:"CAPO LUNGO — seduto su panca con schienale, bilanciere EZ a due mani dietro la testa. Gomiti puntati in avanti e FERMI, scendi finché gli avambracci sono oltre l'orizzontale: è lì che il capo lungo è allungato, ed è tutto il motivo per cui fai questo invece di un pushdown. PARTI LEGGERISSIMO: è la famiglia di esercizi che ti ha dato fastidio al gomito a dicembre. Il carico sale solo quando sei sicuro."},
+    {g:"C1",n:"Chest-supported row · A",p:"3×8–10",r:"75\" poi C2",
+      h:"Pausa di 1\" in contrazione. Non staccare il petto nell'ultima ripetizione."},
+    {g:"C2",n:"Curl panca inclinata",p:"3×8–12 · panca 45°",r:"75\" poi C1",
+      h:"Braccio dietro il tronco: è il vantaggio della variante. Non portare i gomiti avanti."},
+    {n:"Tenuta bilanciere",p:"3× tenuta massima",r:"2'",
+      h:"PRESA — bilanciere nel rack all'altezza dell'anca, lo stacchi da lì e ti alzi. MAI da terra. Presa doppia prona, pollice avvolto: niente presa mista, con una mano supinata la barra non può ruotare e togli metà dello stimolo. Carico tale da cedere intorno ai 30–45 secondi. Progressione: 60\" su tutte le serie, poi aggiungi peso e riparti da 30\". Riappoggia nel rack."}
+  ]);
+}
+
+function lowerWed(){
   return [
     {n:"10 squat a corpo libero",p:"10 lenti",r:"—",warm:true,
       h:"Riscaldamento e termometro: se il ginocchio protesta qui, oggi non aumentare nulla."},
     {n:"Back squat",p:"5×6–8",r:"2–3'",
-      h:"GINOCCHIO BILATERALE PESANTE — RIR 1–2, mai a cedimento. +2,5 kg quando chiudi 8 ripetizioni su tutte le serie. Il fondo corsa è dove il bacino inizia a ruotare: fermati 3–4 cm sopra. Inspira in cima e trattieni per tutta la ripetizione."},
-    {n:"RDL monopodalico",p:"3×10/lato",r:"90\"",
-      h:"ANCA MONOPODALICA — equilibrio, catena posteriore e stabilità del bacino insieme. Parti dal lato debole e fai sull'altro lo stesso numero, non il massimo."},
+      h:"RIR 1–2, mai a cedimento. +2,5 kg quando chiudi 8 su tutte le serie: questo è il rientro graduale, non serve altro. Fermati 3–4 cm sopra il punto in cui il bacino inizia a ruotare. Inspira in cima e trattieni per tutta la ripetizione. Talloni su un rialzo piatto, non sui dischi."},
+    {n:"RDL bilanciere",p:"4×8–10",r:"2–3'",
+      h:"+2,5 kg per volta, non di più. Bilanciere a contatto con la coscia, ginocchia morbide 15–20°, tibia verticale. Il fondo corsa è dove il bacino smette di ruotare: per te appena sotto il ginocchio. Carica il bilanciere nel rack, mai da terra. Se è la presa a cedere prima dei femorali, usa le fasce: il bersaglio qui è la catena posteriore."},
     {n:"Standing hip flexor raise",p:"3×8/lato",r:"60\"",
-      h:"FLESSORE D'ANCA — in piedi su un rialzo, manubrio appeso al piede. Sali sopra i 90°, pausa 1–2\" in alto, discesa lenta. Corpo libero finché il cerchio completo delle CARs non è indolore, poi 2 kg. Se senti il lato esterno dell'anca invece della profondità davanti-dentro, stai compensando col TFL."},
-    {n:"Copenhagen · A",p:"3× per lato",r:"60\"",
-      h:"ADDUTTORI — progressione: leva corta 15\" → leva corta 30\" → leva lunga 15\" → leva lunga 30\". Due settimane per step, non saltarli. Metti la gamba con le mani, non sollevarla attivamente."},
-    {g:"C1",n:"Pallof press",p:"3×10/lato · pausa 3\"",r:"45\" poi C2",
-      h:"ANTI-ROTAZIONE — espira mentre spingi. Bacino e spalle fermi. Progressione: allontanati dall'ancoraggio → pausa più lunga → half-kneeling → in ginocchio → overhead."},
-    {g:"C2",n:"Reverse crunch",p:"3×12–15",r:"45\" poi C3",
-      h:"Lombare schiacciata a terra, movimento dal bacino non dallo slancio delle gambe."},
-    {g:"C3",n:"Calf raise su rialzo, pausa 2\" in basso",p:"3×12–15",r:"45\" poi C1",
-      h:"La pausa in allungamento lavora anche la dorsiflessione: knee-to-wall 8 cm a destra, 10 a sinistra."},
-    {n:"Reverse plank · A",p:"3×10–12 · pausa 2\" in alto",r:"60\"",
-      h:"CATENA POSTERIORE ED ESTENSIONE TORACICA — progressione: tenute 20–30\" → ripetizioni con pausa → disco sul bacino o una gamba sola. Glutei contratti, collo in linea con la colonna."},
-    {n:"Neck work · flesso-estensione",p:"2–3×15–25",r:"45\"",
-      h:"Lento e controllato. Il casco pesa: la resistenza del collo è uno dei limiti nelle uscite lunghe."},
-    {n:"Frogger con rocking",p:"12 oscillazioni lente",r:"—",
-      h:"MOBILITÀ ANCA — avanti e indietro a fine corsa, dove senti lo stretch. Se tira troppo, arretra il bacino verso i talloni."},
-    {n:"Wall sit caricato",p:"3×30–45\"",r:"60\"",
-      h:"In chiusura. Ginocchia a 90°, tibie verticali, posizione identica dal primo all'ultimo secondo. Progressione: corpo libero 45\" → disco 10 kg → 15–20 kg → monopodalico a 60°, 15–20\"/lato."}
-  ];
-}
-function lowerB(){
-  return [
-    {n:"10 squat a corpo libero",p:"10 lenti",r:"—",warm:true,h:"Riscaldamento e termometro."},
-    {n:"RDL bilanciere",p:"3×8–10",r:"2–3'",
-      h:"ANCA BILATERALE PESANTE — +2,5 kg per volta, non di più. Bilanciere a contatto con la coscia, ginocchia morbide 15–20°, tibia verticale. Il fondo corsa è dove il bacino smette di ruotare: per te appena sotto il ginocchio. Carica il bilanciere nel rack, mai da terra."},
-    {n:"Bulgarian split squat",p:"3×8–15/lato",r:"90\"",
-      h:"GINOCCHIO MONOPODALICO — a corpo libero sali di ripetizioni fino a 3×15 controllate, poi riparti da 3×8 con 4 kg. Piede anteriore più laterale, ginocchio verso il mignolo, rialzo basso 20 cm. Due dita sul rack finché l'equilibrio non regge."},
-    {n:"Goblet squat con pausa",p:"3×10–12 · 2\" in buca",r:"90\"",
-      h:"SECONDO STIMOLO QUADRICIPITE — pausa piena senza rimbalzo. Disco alto contro lo sterno, gomiti stretti. Quando 14 kg per 12 diventano facili, rallenta l'eccentrica a 4\" invece di salire di peso."},
-    {n:"Leg curl TRX",p:"3×6–8",r:"90\"",
-      h:"FLESSIONE DEL GINOCCHIO — bacino alto, linea spalle-anche-ginocchia. Progressione: eccentrica 4\" → pausa 1\" in contrazione → monopodalico. Se crampa, fermati a 6."},
-    {n:"Side plank abduction",p:"3×10–12/lato",r:"60\"",
-      h:"ABDUTTORI — sul fianco, gomito e ginocchio a terra, bacino sollevato: alzi TUTTA la gamba, non solo il ginocchio. FERMATI 2–3 cm PRIMA del punto doloroso. Bacino fermo, non ruotare all'indietro. Progressione: corpo libero → elastico sopra le ginocchia → appoggio sul piede."},
-    {n:"Copenhagen · B",p:"3× per lato",r:"60\"",
-      h:"ADDUTTORI — stessa progressione di Lower A: leva corta 15\" → 30\" → leva lunga 15\" → 30\"."},
-    {g:"C1",n:"Side plank thread the needle",p:"3×10/lato",r:"45\" poi C2",
-      h:"ROTAZIONE TORACICA — braccio libero sotto il corpo ruotando il torace, poi riapri. La rotazione viene dal tratto toracico, il bacino resta bloccato. Lento, senza slancio."},
-    {g:"C2",n:"Calf raise una gamba, pausa 2\" in basso",p:"3×10–15",r:"45\" poi C1"},
-    {n:"Reverse plank · B",p:"3×10–12 · pausa 2\" in alto",r:"60\""},
-    {n:"Neck work · flessione laterale",p:"2–3×15–25/lato",r:"45\"",
-      h:"Piano complementare a quello di Lower A. Lento, niente slancio."},
-    {n:"Suitcase deadlift",p:"3×8/lato",r:"90\"",
-      h:"Un manubrio a fianco del corpo, stacco da terra con colonna NEUTRA — né arrotondata né inarcata. Spalle livellate. Parti da 8 kg, +2 kg a settimana. Allena il gesto che ti ha irritato la lombare."}
+      h:"IL MUSCOLO DELLA SELLA — in piedi su un rialzo, manubrio appeso al piede. SALI SOPRA I 90°: sotto, il lavoro se lo prendono retto femorale e TFL. Pausa 1–2\" in alto, discesa lenta. Mano al rack per l'equilibrio va bene. Sei a 10 ripetizioni con 5 kg: sali a 6–7 e riparti da 8."},
+    {n:"Copenhagen",p:"3× per lato",r:"60\"",
+      h:"ADDUTTORI — il tessuto che limita l'apertura dell'anca, cioè la moto. È l'esercizio che salti più spesso ed è l'unico che non recuperi facendo altro. Progressione: leva corta 15\" → leva corta 30\" → leva lunga 15\" → leva lunga 30\". Metti la gamba con le mani, non sollevarla attivamente."}
   ];
 }
 
-function upperWarm(){
-  return [{n:"Face pull elastico + rotazione esterna",p:"2×15 · 2×12/lato",r:"30\"",warm:true,
-    h:"Attivazione, non allenamento. Tienilo leggero: prepara extrarotatori e controllo scapolare."},
-   {n:"Reverse plank",p:"2×20–30\" · ginocchia piegate",r:"30\"",warm:true,
-    h:"Catena posteriore, glutei ed estensione toracica. Ginocchia piegate e piedi a terra finché il ginocchio fa male in estensione; poi versione tesa. Glutei contratti, collo in linea con la colonna."}];
-}
-
-function upperA(){
+function upperFri(){
   return upperWarm().concat([
-    {n:"Lateral raise A",p:"4×12–16",r:"60\"",
-      h:"PRIORITÀ — primo esercizio, da fresco. Progredisci di una ripetizione a settimana prima di salire di peso: a 20 torna a 12 con +1 kg. Inclinati avanti 10–15°, fermati appena sopra l'orizzontale."},
-    {n:"Panca inclinata 30° · A pesante",p:"5×6–8",r:"2–3'",
-      h:"Sali dritto, senza portare i manubri a convergere: la tensione resta costante fino in cima. Prendili dalla panca o dalle cosce, mai da terra."},
-    {n:"Trazioni neutre · A",p:"4×5–8",r:"2–3'",
-      h:"Reps fisse, non max. Quando chiudi 8 su tutte le serie, aggiungi 2,5 kg di zavorra."},
-    {g:"B1",n:"Shoulder press 60° · A",p:"4×8–10",r:"75\" poi B2",
-      h:"Lombi a contatto, costole basse. Se l'ultima ripetizione ti fa inarcare, fermati lì. Trattieni il respiro per tutta la ripetizione."},
-    {g:"B2",n:"Chest-supported row · A",p:"4×8–10",r:"75\" poi B1",
-      h:"Pausa di 1\" in contrazione. Non staccare il petto nell'ultima ripetizione."}
-  ]);
-}
-function upperC(){
-  return upperWarm().concat([
-    {n:"Lateral raise C",p:"4×12–16",r:"60\"",h:"PRIORITÀ — da fresco anche oggi."},
-    {n:"Croci manubri piane",p:"4×8–12 · 4–6 kg",r:"75\"",
-      h:"CAPO STERNALE — braccia a 45–60° dal tronco, MAI a 90°: è lì che la spalla soffriva. Gomiti fissi a 15–20°, scapole retratte e depresse, 1\" di pausa in basso. Chiudi pensando ai gomiti, non alle mani, e fermati prima che i manubri si tocchino. La serie finisce quando perdi la posizione scapolare, non alle 12 ripetizioni. Se la panca resta scomoda: floor flye, scapole appoggiate a terra."},
+    {n:"Lateral raise B",p:"4×12–16",r:"60\"",
+      h:"PRIORITÀ — da fresco anche oggi. Stesse regole di lunedì."},
+    {n:"Panca inclinata 30° · B volume",p:"3×10–12",r:"90\"",
+      h:"Stesso esercizio di lunedì, range più alto. Serve a questo: quando 14 kg per 8 diventa il tuo tetto, il salto al manubrio successivo è grosso — qui intanto continui a progredire in ripetizioni mentre il giorno pesante aspetta. Se preferisci semplificare, puoi fare 6–8 anche oggi: la differenza è piccola."},
+    {n:"Croci manubri piane",p:"4×10–12",r:"75\"",
+      h:"PETTO SENZA GOMITO — l'unico esercizio che carica il pettorale chiedendo zero al tricipite. Braccia a 45–60° dal tronco, MAI a 90°: è lì che la spalla soffriva. Gomiti fissi a 15–20°, scapole retratte e depresse, 1\" di pausa in basso. Chiudi pensando ai gomiti, non alle mani. La serie finisce quando perdi la posizione scapolare. Alternative: floor flye se la spalla tira in basso, croci al TRX se la panca è scomoda — lì si progredisce con l'angolo del corpo, non col peso."},
     {g:"B1",n:"Rear delt row",p:"4×12–15",r:"45\" poi B2",
-      h:"Gomiti larghi e alti, tira verso la parte alta del petto. Guida col gomito, non con la mano. NON retrarre le scapole: qui deve muoversi solo l'omero. Fermati quando i gomiti sono in linea con le spalle. 4–6 kg."},
-    {g:"B2",n:"Kelso shrug",p:"3×12–15",r:"45\" poi B1",
-      h:"Stessa panca e stesso peso del rear delt row. Gomiti TESI: muovono solo le scapole, che si avvicinano e scendono. Se pieghi i gomiti stai facendo un rematore."},
-    {g:"C1",n:"Curl panca inclinata · C",p:"3×8–12",r:"45\" poi C2",
-      h:"Braccio dietro il tronco: è il vantaggio della variante. Non portare i gomiti avanti."},
-    {g:"C2",n:"Skull crusher EZ",p:"3×10–12",r:"45\" poi C3",
-      h:"Gomiti fermi. Scendi dietro la testa, non alla fronte: più allungamento del capo lungo, meno stress sul gomito."},
-    {g:"C3",n:"Reverse curl EZ · C",p:"3×10–12",r:"45\" poi C1"}
+      h:"Gomiti larghi e alti, tira verso la parte alta del petto. Guida col gomito, non con la mano. NON retrarre le scapole: qui deve muoversi solo l'omero. 8–10 kg: la leva è corta, con 4–6 non senti niente."},
+    {g:"B2",n:"Reverse curl EZ",p:"3×10–12",r:"45\" poi B1",
+      h:"Brachiale e brachioradiale, che le prese supine lasciano indietro. Il brachiale sta sotto il bicipite e spingendolo su aumenta lo spessore del braccio."}
   ]);
-}
-function upperB(){
-  return upperWarm().concat([
-    {n:"Lateral raise B",p:"4×12–16",r:"60\"",h:"PRIORITÀ — da fresco."},
-    {n:"Panca inclinata 30° · B volume",p:"5×10–12",r:"90\"",
-      h:"Se per stare nel range devi scendere sotto i 14 kg, resta a 14 e lavora nel range che viene: sotto quel carico il limite diventano gli stabilizzatori, non il petto."},
-    {n:"Trazioni neutre · B",p:"4×5–8",r:"2'"},
-    {g:"B1",n:"Shoulder press 60° · B",p:"4×10–12",r:"75\" poi B2"},
-    {g:"B2",n:"Chest-supported row · B",p:"4×10–12",r:"75\" poi B1",
-      h:"Pausa di 1\" in contrazione."}
-  ]);
-}
-function lowerA(){
-  return [
-    {n:"10 squat a corpo libero",p:"10 lenti",r:"—",warm:true,
-      h:"Termometro: se il ginocchio protesta qui, oggi non aumentare nulla."},
-    {n:"Neck work · flesso-estensione",p:"2–3×15–25",r:"45\"",warm:true,
-      h:"In apertura, prima che gli addominali siano affaticati. Lento e controllato."},
-    {n:"Back squat",p:"5×6–8",r:"2–3'",
-      h:"GINOCCHIO BILATERALE PESANTE — RIR 1–2, mai a cedimento. +2,5 kg quando chiudi 8 su tutte le serie. Fermati 3–4 cm sopra il punto in cui il bacino inizia a ruotare. Inspira in cima e trattieni."},
-    {n:"RDL monopodalico",p:"3×10/lato",r:"90\"",
-      h:"ANCA MONOPODALICA — manubrio nella mano opposta alla gamba d'appoggio. Se l'equilibrio è il limite, usa il kickstand: punta del piede dietro che sfiora. Spingi il bacino indietro, non pensare a scendere."},
-    {n:"Standing hip flexor raise",p:"3×8/lato",r:"60\"",
-      h:"FLESSORE D'ANCA — in piedi su un rialzo, manubrio appeso al piede. Sopra i 90°, pausa 1–2\", discesa lenta. Corpo libero finché il cerchio completo delle CARs non è indolore, poi 2 kg."},
-    {n:"Copenhagen · A",p:"3×8–10/lato",r:"60\"",
-      h:"ADDUTTORI — ripetizioni, non tenute: alza e abbassa il bacino, pausa 1\" in alto. Gli isometrici si appiattiscono oltre i 30–45\". Progressione: leva corta → leva lunga (appoggio sulla caviglia)."},
-    {n:"Calf raise su rialzo, pausa 2\" in basso",p:"3×12–15",r:"60\"",
-      h:"La pausa in allungamento lavora anche la dorsiflessione: knee-to-wall 8 cm a destra, 10 a sinistra."},
-    {g:"C1",n:"Pallof press",p:"3×10/lato · pausa 3\"",r:"45\" poi C2",
-      h:"ANTI-ROTAZIONE — espira mentre spingi, bacino e spalle fermi. Progressione: allontanati dall'ancoraggio → pausa più lunga → half-kneeling → in ginocchio → overhead."},
-    {g:"C2",n:"Reverse crunch",p:"3×12–15",r:"45\" poi C1",
-      h:"Lombare schiacciata a terra, movimento dal bacino non dallo slancio delle gambe."}
-  ];
-}
-function lowerB(){
-  return [
-    {n:"10 squat a corpo libero",p:"10 lenti",r:"—",warm:true,h:"Termometro."},
-    {n:"Neck work · flessione laterale",p:"2–3×15–25/lato",r:"45\"",warm:true,
-      h:"In apertura. Piano complementare a quello di Lower A."},
-    {n:"RDL bilanciere",p:"3×8–10",r:"2–3'",
-      h:"ANCA BILATERALE PESANTE — +2,5 kg per volta. Bilanciere a contatto con la coscia, ginocchia morbide 15–20°, tibia verticale. Fondo corsa dove il bacino smette di ruotare: per te appena sotto il ginocchio. Carica il bilanciere nel rack, mai da terra."},
-    {n:"Bulgarian split squat",p:"3×8–15/lato",r:"90\"",
-      h:"GINOCCHIO MONOPODALICO — RIALZO 20 cm, NON la panca: più è alto, più carico va sul ginocchio davanti. Piede anteriore più laterale, ginocchio verso il mignolo, due dita sul rack. A corpo libero sali a 3×15, poi riparti da 3×8 con 4 kg."},
-    {n:"Goblet squat con pausa",p:"3×10–12 · 2\" in buca",r:"90\"",
-      h:"SECONDO STIMOLO QUADRICIPITE — pausa piena senza rimbalzo. Disco alto contro lo sterno, gomiti stretti."},
-    {n:"Leg curl TRX",p:"3×6–8",r:"90\"",
-      h:"FLESSIONE DEL GINOCCHIO — bacino alto, linea spalle-anche-ginocchia. Progressione: eccentrica 4\" → pausa 1\" in contrazione → monopodalico. Se crampa, fermati a 6."},
-    {n:"Side plank abduction",p:"3×10–12/lato",r:"60\"",
-      h:"ABDUTTORI — sul fianco, gomito e ginocchio a terra, bacino sollevato: alzi TUTTA la gamba. FERMATI PRIMA del punto doloroso. Mano sul fianco: se il bacino si inclina, hai superato il tuo range. 40–45° è il range normale, non 90."},
-    {n:"Copenhagen · B",p:"3×8–10/lato",r:"60\"",
-      h:"ADDUTTORI — stessa progressione di Lower A."},
-    {n:"Calf raise una gamba, pausa 2\" in basso",p:"3×10–15",r:"60\""},
-    {n:"Suitcase deadlift",p:"3×8/lato",r:"90\"",
-      h:"Manubrio a fianco del corpo, colonna NEUTRA — né arrotondata né inarcata. Spalle livellate. Da 8 kg, +2 kg a settimana. Allena il gesto che ti ha irritato la lombare."}
-  ];
 }
 
 function mobilityWalk(){
@@ -480,13 +387,13 @@ const DAILY=[
 ];
 
 const DAYS=[
-  {id:"upA",wd:1,d:"Lun",t:"Upper A",title:"Upper A",tag:"Pesante · petto alto e spalle",get:upperA},
-  {id:"loA",wd:2,d:"Mar",t:"Lower A",title:"Lower A",tag:"Dominante ginocchio",get:lowerA,pain:true},
-  {id:"upC",wd:3,d:"Mer",t:"Upper C",title:"Upper C",tag:"Spalle, braccia, accessori",get:upperC},
-  {id:"upB",wd:4,d:"Gio",t:"Upper B",title:"Upper B",tag:"Volume · petto alto e spalle",get:upperB},
-  {id:"loB",wd:5,d:"Ven",t:"Lower B",title:"Lower B",tag:"Dominante anca",get:lowerB,pain:true},
+  {id:"upMon",wd:1,d:"Lun",t:"Upper A",title:"Upper A",tag:"Petto, spalle, braccia",get:upperMon},
+  {id:"rest2",wd:2,d:"Mar",t:"Riposo",title:"Riposo",tag:"Recupero",get:function(){return[]}},
+  {id:"loWed",wd:3,d:"Mer",t:"Lower",title:"Lower",tag:"Il giorno non negoziabile",get:lowerWed,pain:true},
+  {id:"rest4",wd:4,d:"Gio",t:"Riposo",title:"Riposo",tag:"Recupero",get:function(){return[]}},
+  {id:"upFri",wd:5,d:"Ven",t:"Upper B",title:"Upper B",tag:"Petto, spalle, braccia",get:upperFri},
   {id:"mob2",wd:6,d:"Sab",t:"Cammino",title:"Camminata",tag:"L'unico lavoro aerobico della settimana",get:mobilityWalk},
-  {id:"rest",wd:0,d:"Dom",t:"Riposo",title:"Riposo",tag:"Recupero",get:function(){return[]}}
+  {id:"rest0",wd:0,d:"Dom",t:"Riposo",title:"Riposo",tag:"Recupero",get:function(){return[]}}
 ];
 
 function setsOf(p){
@@ -629,7 +536,7 @@ var render=function render(){
   else if(view==="diario") h+=viewDiary();
   else h+=viewGuide();
 
-  h+='<div class="foot"><span id="savestate">Dati salvati sul dispositivo</span><span class="ver">v26 · 15 nov</span>'+
+  h+='<div class="foot"><span id="savestate">Dati salvati sul dispositivo</span><span class="ver">v27 · 25 nov</span>'+
      '<button id="reset">Azzera tutto</button></div>';
   app.innerHTML=h;
   try{ wire(); }catch(err){ showErr("wire: "+err.message); }
@@ -656,15 +563,15 @@ function viewAllen(){
     const en=S.log[x.id+"|"+todayISO()];
     let d=false;
     if(en){const l=x.get();let t=0,c=0;l.forEach(function(y,i){const n=setsOf(y.p);t+=n;const a=en.sets[i]||[];for(let j=0;j<n;j++) if(a[j])c++;});d=t>0&&c===t;}
-    h+='<button class="chip'+(x.id==="rest"?" rest":"")+'" data-day="'+x.id+'" role="tab" aria-selected="'+(day===x.id)+'">'+
+    h+='<button class="chip'+(x.id.indexOf("rest")===0?" rest":"")+'" data-day="'+x.id+'" role="tab" aria-selected="'+(day===x.id)+'">'+
        '<div class="d">'+x.d+'</div><div class="t">'+x.t+(d?'<span class="dot"></span>':'')+'</div></button>';
   });
   h+='</div>';
 
-  if(D.id==="rest"){
+  if(D.id.indexOf("rest")===0){
     h+='<div class="sesshead"><div><h1>'+D.title+'</h1><div class="tag">'+D.tag+'</div></div></div>';
     h+='<div class="block calm"><h4>Cosa fare</h4><p>La mobilità quotidiana, se non l\'hai già fatta. '+
-       'Per il resto niente: il recupero è dove avviene l\'adattamento, e con 4 sedute pesanti in settimana ti serve.</p>'+
+       'Per il resto niente: tre sedute a settimana funzionano perché sono dure, e sono dure solo se arrivi riposato.</p>'+
        '<p>Se vuoi muoverti: cammina.</p></div>';
     return h;
   }
@@ -731,7 +638,7 @@ function viewAllen(){
        '<button class="flag" data-f="movie" aria-pressed="'+(!!e.flags.movie)+'">Movie sign</button>'+
        '<button class="flag" data-f="rigidita" aria-pressed="'+(!!e.flags.rigidita)+'">Rigidità mattutina</button>'+
        '<button class="flag" data-f="valgo" aria-pressed="'+(!!e.flags.valgo)+'">Valgo</button></div>'+
-       '<textarea class="note" placeholder="Note tecniche — es. «valgo sx allo step-up, serie 3»">'+esc(e.note||"")+'</textarea>';
+       '<textarea class="note" placeholder="Note tecniche — es. «polso stanco prima del deltoide, serie 3»">'+esc(e.note||"")+'</textarea>';
     const cnt=(e.flags.movie?1:0)+(e.flags.rigidita?1:0)+((e.pain.after||0)>3?1:0);
     if(e.flags.gonfiore) h+='<div class="block warn" style="margin-bottom:0"><h4>Gonfiore</h4>'+
       '<p>Un tendine sovraccarico non gonfia. Fermati e fatti valutare: qui il protocollo non basta.</p></div>';
@@ -753,7 +660,7 @@ function viewDaily(){
     '<div class="gauge"><b class="'+(pct===100?"full":"")+'">'+pct+'%</b><i>'+done+'/'+DAILY.length+'</i></div></div>'+
     '<div class="bar"><i class="'+(pct===100?"full":"")+'" style="width:'+pct+'%"></i></div>';
   h+='<div class="block"><h4>Facoltativa</h4>'+
-     '<p>Il lavoro sull\'anca sta dentro le sedute: hip flexor raise in Lower A, 90/90 e fire hydrant in Lower B. '+
+     '<p>Il lavoro sull\'anca che conta sta dentro la seduta del mercoledì: hip flexor raise e Copenhagen. '+
      'Questi tre sono un extra per i giorni off, non un obbligo.</p>'+
      '<p>Prima di salire in moto: thigh master, 20 ripetizioni per verso.</p></div>';
   h+='<div class="rows">';
@@ -778,9 +685,9 @@ function viewProg(){
     '<p>Scrivi il carico nel campo accanto a un esercizio e da lì in poi lo ritrovi qui, '+
     'settimana per settimana. Nella seduta ti compare anche il valore dell\'ultima volta, '+
     'da ricopiare con un tocco.</p></div>';
-  h+='<div class="block"><h4>Come leggerlo</h4><p>Sui multiarticolari +2,5 kg ogni due settimane '+
-     'è già veloce per il tuo caso. Se vedi tre settimane di fila con lo stesso valore su squat o RDL, '+
-     'non è stallo: è il ritmo previsto.</p></div>';
+  h+='<div class="block"><h4>Come leggerlo</h4><p>Il carico fermo per due o tre settimane su squat o RDL '+
+     'non è uno stallo: è il ritmo previsto, perché nel frattempo salgono le ripetizioni. '+
+     'Lo stallo vero è un mese senza muovere né carico né ripetizioni.</p></div>';
   names.sort();
   names.forEach(function(n){
     const l=H[n].slice(-6);
@@ -816,106 +723,62 @@ function viewDiary(){
 
 function viewGuide(){
   let h='<div class="sesshead"><div><h1>Guida</h1>'+
-    '<div class="tag">Regole, progressioni, riferimenti</div></div></div>';
-  h+='<details open><summary>Come progredire</summary><div class="body">'+
-     '<p><b>Un solo parametro alla volta.</b> Mai carico e profondità, o carico e volume, nella stessa settimana. '+
-     'È l\'errore che ti ha fermato due mesi a giugno.</p>'+
-     '<h5>Multiarticolari pesanti</h5>'+
-     '<p>Back squat, RDL: RIR 1–2, mai a cedimento. <b>+2,5 kg</b> quando chiudi il range alto su tutte le serie.</p>'+
-     '<h5>Monopodalici a corpo libero</h5>'+
-     '<p>Sali di ripetizioni fino a 3×15 controllate, poi riparti da 3×8 con il carico minimo. '+
-     'Prima di aggiungere peso puoi anche rallentare l\'eccentrica a 3\" o mettere una pausa di 2\" in basso.</p>'+
-     '<h5>Isometrici</h5>'+
-     '<p>Fino a 45\", oltre diventa resistenza. Poi aggiungi carico ripartendo da 30\".</p>'+
-     '<h5>Lavoro d\'anca</h5>'+
-     '<p>Fermati sempre prima del punto doloroso: il range si allarga dietro al lavoro, forzarlo mantiene il tessuto irritato. '+
-     'Carico solo quando il range completo è indolore da due settimane.</p>'+
-     '<h5>Il segnale</h5>'+
-     '<p>Se i carichi salgono, il volume è sufficiente. Se un gruppo si ferma per un mese, aggiungi serie <b>a quel gruppo</b>, non a tutto.</p>'+
+    '<div class="tag">La regola, i segnali, il backup</div></div></div>';
+  h+='<details open><summary>La regola</summary><div class="body">'+
+     '<p><b>Doppia progressione, su tutto, senza eccezioni.</b></p>'+
+     '<p>Arrivi in cima al range di ripetizioni su <b>tutte</b> le serie → aggiungi il minimo incremento possibile → '+
+     'riparti dal fondo del range.</p>'+
+     '<p>Segni ogni serie. Ogni settimana c\'è una sola domanda, e vale per ogni riga della scheda: '+
+     '<b>ho battuto la settimana scorsa?</b> Se no, perché — dormito poco, mangiato poco, carico salito troppo in fretta?</p>'+
+     '<h5>L\'unica eccezione</h5>'+
+     '<p>Sui multiarticolari — squat, panca, trazioni, RDL — fermati una o due ripetizioni prima del cedimento. '+
+     'Sugli isolamenti l\'ultima serie puoi tirarla fino a dove la tecnica regge. '+
+     'Non è teoria: è per il ginocchio e per il gomito.</p>'+
+     '<h5>Un solo parametro alla volta</h5>'+
+     '<p>Mai carico e profondità, o carico e volume, nella stessa settimana. È l\'errore che ti ha fermato due mesi a giugno.</p>'+
+     '<h5>Quando aggiungere volume</h5>'+
+     '<p>Il volume è una leva da tirare quando ti fermi, non una tassa da pagare subito. '+
+     'Se un gruppo si blocca per un mese mentre il resto sale, aggiungi serie <b>a quel gruppo</b>. '+
+     'Le prime quattro in riserva sono le alzate laterali del mercoledì.</p>'+
      '</div></details>';
-  h+='<details><summary>Regole ginocchio</summary><div class="body">'+
-     '<h5>Durante l\'esercizio</h5><ul>'+
-     '<li>Fastidio fino a 3/10: procedi</li>'+
+  h+='<details><summary>Segnali · ginocchio e gomito</summary><div class="body">'+
+     '<h5>Le tre soglie</h5><ul>'+
+     '<li>Fastidio fino a 3/10 durante: procedi</li>'+
      '<li>Deve tornare al livello base entro 24 ore</li>'+
      '<li>Non deve peggiorare di seduta in seduta</li>'+
-     '<li>Se sfori: riduci profondità o carico, non fermarti</li></ul>'+
-     '<h5>I tre precursori</h5><p>Arrivano prima del dolore in accosciata. Uno → blocca i carichi due settimane. Due → torna indietro di due settimane.</p><ul>'+
+     '<li>Se sfori: riduci carico, non fermarti del tutto</li></ul>'+
+     '<h5>I tre precursori del ginocchio</h5>'+
+     '<p>Arrivano prima del dolore in accosciata. Uno → blocca i carichi due settimane. Due → torna indietro di due settimane.</p><ul>'+
      '<li>Rigidità mattutina al ginocchio</li>'+
      '<li>Movie sign: fastidio alzandoti dopo essere stato seduto a lungo</li>'+
      '<li>Fastidio a 24–48 ore invece che durante</li></ul>'+
+     '<h5>Il gomito destro</h5>'+
+     '<p>A dicembre ha fatto rumore per tre settimane: gomito dormendo, inserzione del tricipite dopo gli skull crusher, '+
+     'panca inclinata. Dieci giorni di pausa l\'hanno chiuso, e il rientro è stato pulito anche col reverse curl.</p>'+
+     '<p>La causa era un picco di volume, non un esercizio: terza upper aggiunta, skull crusher e zavorra alle trazioni '+
+     'nelle stesse settimane. Lo skull crusher è fuori per sempre. Le estensioni overhead sono la stessa famiglia: '+
+     'ci entri piano e sali solo quando sei sicuro. Se torna, è il segnale che stai salendo troppo in fretta su più fronti insieme.</p>'+
      '<h5>Stop e valutazione</h5><ul>'+
      '<li>Gonfiore — un tendine sovraccarico non gonfia</li>'+
      '<li>Blocchi articolari, cedimenti, dolore notturno</li>'+
-     '<li>Formicolio vero (non tensione) estendendo la gamba, senza DOMS</li>'+
-     '<li>Dolore puntuale sul pube che resta dopo l\'allenamento</li></ul></div></details>';
-
-  h+='<details><summary>Tecnica</summary><div class="body">'+
-     '<h5>Anti-valgo — split squat, bulgarian, squat, step-up</h5><ul>'+
-     '<li>Piede anteriore più laterale, non in linea</li>'+
-     '<li>Ginocchio spinto verso il mignolo</li>'+
-     '<li>Peso su tallone e bordo esterno</li>'+
-     '<li>Busto leggermente avanti: sposta il carico dal ginocchio all\'anca</li>'+
-     '<li>Manubrio in una mano sola, lato opposto alla gamba che lavora</li></ul>'+
-     '<h5>RDL</h5><ul><li>Scendi solo fino a dove la schiena resta neutra</li>'+
-     '<li>Ginocchia morbide 15–20°, mai bloccate</li>'+
-     '<li>Bilanciere a contatto con la coscia per tutta la discesa</li></ul>'+
-     '<h5>Croci</h5><ul><li>Gomiti a 15–20° fissi, mai dritti</li>'+
-     '<li>1 secondo di pausa in basso</li>'+
-     '<li>Fermati prima che i manubri si tocchino</li>'+
-     '<li>Scapole retratte e depresse, carico moderato</li></ul>'+
-     '<h5>Step-over</h5><ul><li>Ginocchio alto e piegato, non gamba tesa</li>'+
-     '<li>Busto eretto: se ti inclini, la barra è troppo alta</li>'+
-     '<li>Devi poterti fermare 2 secondi con la gamba sospesa</li></ul>'+
+     '<li>Formicolio vero (non tensione) estendendo la gamba, senza DOMS</li></ul>'+
+     '<p>Niente FANS: col Crohn non è una strada. Paracetamolo se serve.</p></div></details>';
+  h+='<details><summary>Tecnica · quello che non sta nelle note</summary><div class="body">'+
      '<h5>Prendere i manubri</h5>'+
-     '<p>Mai da terra in piedi. Tienili su un rialzo all\'altezza di ginocchia o anca, o caricali direttamente sulla panca.</p>'+
-     '<p>Per la panca inclinata: siediti, manubri in verticale sulle cosce, poi sdraiati indietro spingendoli su con le ginocchia uno alla volta.</p>'+
-     '<p>Il gesto non si evita per sempre: lo si allena. Suitcase deadlift in Lower B, +2 kg a settimana.</p>'+
-     '<h5>Simmetria</h5><p>Parti sempre dal lato debole e fai sull\'altro lo stesso numero di ripetizioni, '+
-     'non il massimo possibile. Flessori: peggio a destra. Monopodalico: peggio a sinistra.</p></div></details>';
-
-  h+='<details open><summary>Nutrizione · priorità attuale</summary><div class="body">'+
-     '<table><tr><td>Calorie</td><td>2.500–2.700 kcal/die · 2.700–2.800 nei giorni di camminata</td></tr>'+
-     '<tr><td>Proteine</td><td>100–120 g/die, 4 pasti da ~30 g</td></tr>'+
-     '<tr><td>Creatina</td><td>3–5 g/die, monoidrato</td></tr>'+
-     '<tr><td>Crescita</td><td>+140 g a settimana (0,25% del peso)</td></tr></table>'+
-     '<h5>Se stai mettendo grasso</h5>'+
-     '<p>Pesati 3 volte a settimana, al mattino a digiuno, e usa la media settimanale. '+
-     'Salire troppo in fretta significa che il surplus va in tessuto adiposo.</p>'+
-     '<table><tr><th>Aumento medio</th><th>Cosa fare</th></tr>'+
-     '<tr><td>&gt;300 g/sett</td><td>−250 kcal</td></tr>'+
-     '<tr><td>100–250 g/sett</td><td>Non toccare niente</td></tr>'+
-     '<tr><td>&lt;100 g/sett</td><td>+150 kcal</td></tr></table>'+
-     '<p>Non scendere sotto le 2.300 kcal: sotto quella soglia perdi anche lo stimolo per costruire.</p>'+
-     '<h5>Le 300 kcal più facili da aggiungere</h5><ul>'+
-     '<li>30 g di frutta secca — ~200 kcal in un pugno</li>'+
-     '<li>Un cucchiaio di olio extravergine in più su ogni piatto — ~120 kcal</li>'+
-     '<li>Shaker: latte intero, banana, burro d\'arachidi, proteine — ~500 kcal in due minuti</li></ul>'+
-     '<p>I liquidi calorici sono l\'arma migliore per chi fa fatica a mangiare: non saziano come il solido.</p>'+
-     '<p><b>È il collo di bottiglia attuale.</b> I carichi salgono e il volume è sufficiente, ma con il peso fermo il risultato resta parziale.</p>'+
-     '<p>Con il Crohn in remissione vale un controllo di vitamina D, B12, ferritina e albumina.</p></div></details>';
-
-  h+='<details><summary>Test da fare</summary><div class="body">'+
-     '<p>Servono a tarare le progressioni sui tuoi numeri invece che sulle medie. Misura sempre entrambi i lati.</p>'+
-     '<table><tr><th>Test</th><th>Riferimento</th></tr>'+
-     '<tr><td>Knee-to-wall</td><td>≥10 cm · differenza tra lati &lt;2 cm</td></tr>'+
-     '<tr><td>Side plank per lato</td><td>≥45–50" · differenza &lt;15%</td></tr>'+
-     '<tr><td>Single-leg squat filmato</td><td>Rotula sopra il secondo dito</td></tr>'+
-     '<tr><td>Step-down filmato 20 cm</td><td>5 rip/lato, stessa lettura</td></tr>'+
-     '<tr><td>Passive SLR</td><td>70–80° = normale</td></tr>'+
-     '<tr><td>Toe touch</td><td>Distanza dita-pavimento in cm</td></tr>'+
-     '<tr><td>Ginocchio alto attivo vs passivo</td><td>La differenza è il deficit attivo</td></tr>'+
-     '<tr><td>Pivot hold 30"</td><td>Destro sul rialzo 40 cm, sinistro a terra</td></tr></table>'+
-     '<p>Ripeti ogni 4 settimane: foto dall\'alto dello straddle, distanza dita-pavimento, '+
-     'altezza del ginocchio alto segnata col nastro, peso corporeo. I numeri valgono più delle sensazioni: '+
-     'quelle oscillano con l\'ora del giorno e i DOMS.</p></div></details>';
-
-  h+='<details><summary>Aspettative</summary><div class="body"><table>'+
-     '<tr><td>2–3 settimane</td><td>Il "tappo" del flessore d\'anca si ammorbidisce</td></tr>'+
-     '<tr><td>6–8 settimane</td><td>Gamba che sale sul gesto reale</td></tr>'+
-     '<tr><td>6–10 settimane</td><td>Toccare le punte</td></tr>'+
-     '<tr><td>8–12 settimane</td><td>Squat a profondità piena con carico</td></tr>'+
-     '<tr><td>12+ settimane</td><td>Apertura adduttori — è tessuto tendineo, si adatta in mesi</td></tr>'+
-     '</table></div></details>';
+     '<p>Mai da terra in piedi. Tienili su un rialzo all\'altezza di ginocchia o anca, o caricali direttamente sulla panca. '+
+     'Per la panca inclinata: siediti, manubri in verticale sulle cosce, poi sdraiati indietro spingendoli su con le ginocchia, uno alla volta.</p>'+
+     '<h5>Bilanciere</h5>'+
+     '<p>Squat, RDL e tenuta: carica e scarica sempre nel rack, mai da terra. '+
+     'Parliamo in peso dei dischi, la barra si somma a parte.</p>'+
+     '<h5>Respirazione</h5>'+
+     '<p>Squat e panca: inspira in cima e trattieni per tutta la ripetizione. '+
+     'La rigidità viene dalla pressione addominale, ed è anche quello che ti ha tolto l\'affaticamento lombare in accosciata.</p>'+
+     '<h5>Simmetria</h5>'+
+     '<p>Sui monolaterali parti sempre dal lato debole e fai sull\'altro lo stesso numero di ripetizioni, '+
+     'non il massimo possibile. Flessore d\'anca: peggio a destra.</p>'+
+     '<h5>Il mercoledì</h5>'+
+     '<p>È il giorno non negoziabile. Con un solo giorno gambe, saltarlo significa una settimana a zero. '+
+     'Dura 35 minuti: non c\'è scusa che regga.</p></div></details>';
   h+='<details><summary>Backup dei dati</summary><div class="body">'+
      '<p>Prima di sostituire l\'app con una versione aggiornata, esporta. Poi riapri questa sezione '+
      'nella nuova versione e reimporta.</p>'+
@@ -1131,7 +994,7 @@ function wire(){
 
   const rs=document.getElementById("reset");
   if(rs) rs.onclick=async function(){
-    if(!confirm("Azzera settimana, serie, carichi e diario. Non si può annullare.")) return;
+    if(!confirm("Azzera serie, carichi e diario. Non si può annullare.")) return;
     S={week:1,log:{},daily:{},hist:{},started:todayISO()};
     backupWrite(JSON.stringify(S));
     try{await window.storage.set(KEY,JSON.stringify(S));}catch(e){}
