@@ -319,26 +319,32 @@ window.addEventListener("unhandledrejection",function(ev){
 /* ============ PROGRAMMA ============ */
 
 function upperWarm(){
-  return [{n:"Face pull elastico + rotazione esterna",p:"2×15",r:"30\"",warm:true,
-    h:"Attivazione, non allenamento. Leggero: prepara extrarotatori e controllo scapolare."}];
+  return [
+    {n:"Estensione dorsale sulla panca",p:"2×45\"",r:"30\"",warm:true,
+      h:"IL VERO LIMITE DEL TUO OVERHEAD — in ginocchio di fianco alla panca, gomiti appoggiati sopra, lasci cadere il petto verso il pavimento tenendo le costole basse. Il tratto dorsale rigido è la ragione per cui nel test al muro devi inarcare la lombare per alzare le braccia, e la mobilità overhead dipende più da lui che dalla spalla. Due minuti prima di ogni upper, tutte le volte."},
+    {n:"Face pull elastico + rotazione esterna",p:"2×15",r:"30\"",warm:true,
+      h:"Attivazione, non allenamento. Leggero: prepara extrarotatori e controllo scapolare."}
+  ];
 }
 
 function upperMon(){
   return upperWarm().concat([
-    {n:"Lateral raise A",p:"4×12–16",r:"60\"",
-      h:"PRIORITÀ — primo esercizio, da fresco. Inclinati avanti 10–15°, fermati appena sopra l'orizzontale. Manubrio spinto in fondo al palmo contro la base del pollice, e non stringere: deve solo non cadere. Se il polso si stanca prima del deltoide, sei a troppe ripetizioni — sali di peso e torna a 12."},
-    {n:"Panca inclinata 30° · A pesante",p:"4×6–8",r:"2–3'",
-      h:"Sali dritto, senza far convergere i manubri: la tensione resta costante fino in cima. Prendili dalla panca o dalle cosce, mai da terra. RIR 1–2, mai a cedimento."},
-    {g:"B1",n:"Trazioni neutre · A",p:"3×5–8",r:"90\" poi B2",
-      h:"Ripetizioni fisse, non massimali. Quando chiudi 8 su tutte le serie, aggiungi 2,5 kg di zavorra."},
-    {g:"B2",n:"Estensioni tricipiti overhead EZ",p:"3×10–12",r:"90\" poi B1",
-      h:"CAPO LUNGO — seduto su panca con schienale, bilanciere EZ a due mani dietro la testa. Gomiti puntati in avanti e FERMI, scendi finché gli avambracci sono oltre l'orizzontale: è lì che il capo lungo è allungato, ed è tutto il motivo per cui fai questo invece di un pushdown. PARTI LEGGERISSIMO: è la famiglia di esercizi che ti ha dato fastidio al gomito a dicembre. Il carico sale solo quando sei sicuro."},
-    {g:"C1",n:"Chest-supported row · A",p:"3×8–10",r:"75\" poi C2",
+    {n:"Collo · estensione",p:"3×12–20",r:"45\"",
+      h:"IL MUSCOLO DEL CASCO — prono sulla panca, testa fuori dal bordo, IMBRACATURA CON CATENA — è l'attrezzo giusto per questa direzione e ti dà gli incrementi da mezzo chilo infilando i dischetti sulla catena. Coi dischi appoggiati passeresti da 5 a 10, cioè un salto del 100%. Movimento lento e controllato, niente slancio. Eri a 4×20 con 5 kg: a venti ripetizioni sei lontano dal cedimento. Sali a 7 kg (5+2 sulla catena) e lavora in 12–15 su tre serie. Doppia progressione: 20 su tutte le serie, poi +1 kg e riparti da 12. QUI PROGREDISCI PIÙ LENTO CHE ALTROVE, mezzo chilo o un chilo per volta. Mal di testa, capogiri o formicolii: fermati, non è una zona dove si insiste."},
+    {n:"Collo · flessione",p:"3×12–20",r:"45\"",
+      h:"IMBRACATURA ANCHE QUI — supino sulla panca, testa fuori dal bordo, la catena pende verso il pavimento e i dischetti ci si infilano sopra. Niente da bilanciare sulla fronte: con due o tre dischi sciolti, per quindici ripetizioni, non sta in piedi. Lo scomodo è indossarla, ed è un costo una volta per seduta. Ripiego se proprio non va: dischi avvolti nell'asciugamano e lembi tenuti con le mani, non appoggiati. Mento verso lo sterno, lento. Serve per la moto ma soprattutto per le tue otto ore allo schermo: testa in avanti tutto il giorno significa estensori sempre accesi e flessori profondi deboli, e lo squilibrio tra i due è il problema."},
+    {n:"Lateral raise",p:"4×12–16",r:"60\"",
+      h:"PRIORITÀ — primo esercizio, da fresco. Inclinati avanti 10–15°, fermati appena sopra l'orizzontale. Manubrio spinto in fondo al palmo contro la base del pollice, e non stringere: deve solo non cadere. Il tuo incremento minimo è +1 kg per manubrio, che a 7 kg è il 14%: per questo le ripetizioni contano più del peso. Porta tutte le serie a 16 prima di salire, poi riparti da 12."},
+    {n:"Panca inclinata 30°",p:"4×6–8",r:"2'",
+      h:"Stesso carico e stesso range del venerdì: un esercizio solo, una progressione sola. Sali dritto, senza far convergere i manubri. Prendili dalla panca o dalle cosce, mai da terra. RIR 1–2, mai a cedimento. I 2' sono un minimo, non un tetto: se vuoi prenderti di più, prenditelo — i recuperi lunghi fanno crescere di più, non di meno."},
+    {n:"Trazioni neutre",p:"3×5–8",r:"2'",
+      h:"DI LÀ, TUTTE DI SEGUITO — un viaggio solo. Ripetizioni fisse, non massimali. Quando chiudi 8 su tutte le serie, aggiungi 1–2 kg di zavorra."},
+    {n:"Shoulder press 60°",p:"3×8–10",r:"90\"",
+      h:"L'UNICO LAVORO OVERHEAD CARICATO della scheda. I 60° non sono una scorciatoia: sono il massimo che la tua spalla regge oggi senza rubare range alla lombare. Lombi a contatto, costole basse, trattieni il respiro. Quando il test al muro migliora, 60° → 75° → verticale è una progressione che vale quanto aggiungere peso. Non anticiparla."},
+    {n:"Chest-supported row",p:"3×8–10",r:"75\"",
       h:"Pausa di 1\" in contrazione. Non staccare il petto nell'ultima ripetizione."},
-    {g:"C2",n:"Curl panca inclinata",p:"3×8–12 · panca 45°",r:"75\" poi C1",
-      h:"Braccio dietro il tronco: è il vantaggio della variante. Non portare i gomiti avanti."},
-    {n:"Tenuta bilanciere",p:"3× tenuta massima",r:"2'",
-      h:"PRESA — bilanciere nel rack all'altezza dell'anca, lo stacchi da lì e ti alzi. MAI da terra. Presa doppia prona, pollice avvolto: niente presa mista, con una mano supinata la barra non può ruotare e togli metà dello stimolo. Carico tale da cedere intorno ai 30–45 secondi. Progressione: 60\" su tutte le serie, poi aggiungi peso e riparti da 30\". Riappoggia nel rack."}
+    {n:"Estensioni tricipiti overhead manubrio",p:"3×10–12/lato",r:"60\"",
+      h:"CAPO LUNGO, NEL RANGE CHE HAI — un manubrio solo, seduto con la schiena BEN APPOGGIATA allo schienale. LA REGOLA È LA LOMBARE: porti il braccio indietro solo fin dove la schiena resta incollata al pad. Se si stacca sei oltre il tuo range e lo stai rubando alla colonna: torna indietro. Non arriverai verticale, e va bene — alleni il capo lungo nella posizione più lunga che possiedi oggi, e quella si allunga con l'estensione dorsale e i dead hang. Tieni fermo il gomito con la mano libera. Sinistro prima, stesso numero sul destro. Carico leggerissimo: è la famiglia di esercizi che ti ha dato fastidio al gomito a dicembre."}
   ]);
 }
 
@@ -347,28 +353,42 @@ function lowerWed(){
     {n:"10 squat a corpo libero",p:"10 lenti",r:"—",warm:true,
       h:"Riscaldamento e termometro: se il ginocchio protesta qui, oggi non aumentare nulla."},
     {n:"Back squat",p:"5×6–8",r:"2–3'",
-      h:"RIR 1–2, mai a cedimento. +2,5 kg quando chiudi 8 su tutte le serie: questo è il rientro graduale, non serve altro. Fermati 3–4 cm sopra il punto in cui il bacino inizia a ruotare. Inspira in cima e trattieni per tutta la ripetizione. Talloni su un rialzo piatto, non sui dischi."},
+      h:"RIR 1–2, mai a cedimento. +2 kg (1 per lato) quando chiudi 8 su tutte le serie; quando +2 non passa più, scendi a +1 kg con i dischi da 0,5. Questo è il rientro graduale, non serve altro. Fermati 3–4 cm sopra il punto in cui il bacino inizia a ruotare. Inspira in cima e trattieni. Talloni su un rialzo piatto, non sui dischi."},
     {n:"RDL bilanciere",p:"4×8–10",r:"2–3'",
-      h:"+2,5 kg per volta, non di più. Bilanciere a contatto con la coscia, ginocchia morbide 15–20°, tibia verticale. Il fondo corsa è dove il bacino smette di ruotare: per te appena sotto il ginocchio. Carica il bilanciere nel rack, mai da terra. Se è la presa a cedere prima dei femorali, usa le fasce: il bersaglio qui è la catena posteriore."},
+      h:"+2 kg per volta, +1 kg quando si fa dura. Bilanciere a contatto con la coscia, ginocchia morbide 15–20°, tibia verticale. Il fondo corsa è dove il bacino smette di ruotare: per te appena sotto il ginocchio. Carica nel rack, mai da terra. Se è la presa a cedere prima dei femorali, usa le fasce: il bersaglio qui è la catena posteriore."},
+    {n:"Dead hang",p:"3×30\"",r:"60\"",
+      h:"PRESA E OVERHEAD IN UNO — appeso passivo alla sbarra, braccia tese, spalle rilassate. Fa due lavori: allena la presa di sostegno, cioè quella che ti molla durante l'RDL, e accumula tempo in flessione completa di spalla sotto la trazione del tuo peso — il lavoro che un giorno ti farà passare il test al muro. Per questo ha sostituito la tenuta col bilanciere: stessa qualità di presa, più il range overhead che quella non dà. Subito dopo l'RDL, quando gli avambracci sono già stanchi: è lo stato in cui ti serve resistere. Se 30\" sono troppi parti da 15\". PROGRESSIONE: 3×30\" → 3×45\" → 3×60\" a corpo libero, e solo quando i 60\" sono comodi su tutte e tre si comincia con 2,5 kg — realisticamente due mesi. Zavorrato va fatto appeso ATTIVO, con una leggera depressione delle scapole: passivo va bene a corpo libero, col peso scarica troppo sulle strutture passive della spalla. Evidenza discreta, non fortissima: razionale meccanico solido, pochi studi controllati."},
     {n:"Standing hip flexor raise",p:"3×8/lato",r:"60\"",
-      h:"IL MUSCOLO DELLA SELLA — in piedi su un rialzo, manubrio appeso al piede. SALI SOPRA I 90°: sotto, il lavoro se lo prendono retto femorale e TFL. Pausa 1–2\" in alto, discesa lenta. Mano al rack per l'equilibrio va bene. Sei a 10 ripetizioni con 5 kg: sali a 6–7 e riparti da 8."},
+      h:"IL MUSCOLO DELLA SELLA — in piedi su un rialzo, manubrio appeso al piede. SALI SOPRA I 90°: sotto, il lavoro se lo prendono retto femorale e TFL. Pausa 1–2\" in alto, discesa lenta. Mano al rack per l'equilibrio va bene. Sei a 10 ripetizioni con 5 kg: sali a 6 e riparti da 8. Parti dal lato debole, il destro, e fai sull'altro lo stesso numero."},
     {n:"Copenhagen",p:"3× per lato",r:"60\"",
-      h:"ADDUTTORI — il tessuto che limita l'apertura dell'anca, cioè la moto. È l'esercizio che salti più spesso ed è l'unico che non recuperi facendo altro. Progressione: leva corta 15\" → leva corta 30\" → leva lunga 15\" → leva lunga 30\". Metti la gamba con le mani, non sollevarla attivamente."}
+      h:"ADDUTTORI — il tessuto che limita l'apertura dell'anca, cioè la moto. È l'esercizio che salti più spesso ed è l'unico che non recuperi facendo altro. Progressione: leva corta 15\" → leva corta 30\" → leva lunga 15\" → leva lunga 30\". Metti la gamba con le mani, non sollevarla attivamente."},
+    {n:"Pallof press",p:"3×10/lato",r:"60\"",
+      h:"ANTI-ROTAZIONE — elastico ancorato di lato all'altezza del petto, mani al centro dello sterno, spingi avanti e resisti alla torsione. Non è un esercizio di braccia: le braccia tengono, il tronco impedisce la rotazione. In half-kneeling se vuoi più lavoro di anca. Tu stesso avevi scritto che è durissimo. Progredisci allontanandoti dall'ancoraggio o con un elastico più duro."},
+    {n:"Reverse crunch",p:"3×12–15",r:"60\"",
+      h:"Flessione. Supino, ginocchia piegate, porti il bacino verso le costole arrotolando la colonna — non alzi solo le gambe, quello è flessore d'anca. Risalita lenta. Quando 15 diventano facili, rallenta la discesa invece di aggiungere peso."},
   ];
 }
 
 function upperFri(){
   return upperWarm().concat([
-    {n:"Lateral raise B",p:"4×12–16",r:"60\"",
-      h:"PRIORITÀ — da fresco anche oggi. Stesse regole di lunedì."},
-    {n:"Panca inclinata 30° · B volume",p:"3×10–12",r:"90\"",
-      h:"Stesso esercizio di lunedì, range più alto. Serve a questo: quando 14 kg per 8 diventa il tuo tetto, il salto al manubrio successivo è grosso — qui intanto continui a progredire in ripetizioni mentre il giorno pesante aspetta. Se preferisci semplificare, puoi fare 6–8 anche oggi: la differenza è piccola."},
+    {n:"Collo · estensione",p:"3×12–20",r:"45\"",
+      h:"IL MUSCOLO DEL CASCO — prono sulla panca, testa fuori dal bordo, IMBRACATURA CON CATENA — è l'attrezzo giusto per questa direzione e ti dà gli incrementi da mezzo chilo infilando i dischetti sulla catena. Coi dischi appoggiati passeresti da 5 a 10, cioè un salto del 100%. Movimento lento e controllato, niente slancio. Eri a 4×20 con 5 kg: a venti ripetizioni sei lontano dal cedimento. Sali a 7 kg (5+2 sulla catena) e lavora in 12–15 su tre serie. Doppia progressione: 20 su tutte le serie, poi +1 kg e riparti da 12. QUI PROGREDISCI PIÙ LENTO CHE ALTROVE, mezzo chilo o un chilo per volta. Mal di testa, capogiri o formicolii: fermati, non è una zona dove si insiste."},
+    {n:"Collo · flessione",p:"3×12–20",r:"45\"",
+      h:"IMBRACATURA ANCHE QUI — supino sulla panca, testa fuori dal bordo, la catena pende verso il pavimento e i dischetti ci si infilano sopra. Niente da bilanciare sulla fronte: con due o tre dischi sciolti, per quindici ripetizioni, non sta in piedi. Lo scomodo è indossarla, ed è un costo una volta per seduta. Ripiego se proprio non va: dischi avvolti nell'asciugamano e lembi tenuti con le mani, non appoggiati. Mento verso lo sterno, lento. Serve per la moto ma soprattutto per le tue otto ore allo schermo: testa in avanti tutto il giorno significa estensori sempre accesi e flessori profondi deboli, e lo squilibrio tra i due è il problema."},
+    {n:"Lateral raise",p:"4×12–16",r:"60\"",
+      h:"PRIORITÀ — da fresco anche oggi. Stesso carico di lunedì: una sola progressione, un solo numero da battere."},
+    {n:"Panca inclinata 30°",p:"3×6–8",r:"2'",
+      h:"Stesso carico e stesso range di lunedì. Tre serie invece di quattro: è la seconda seduta pesante della settimana sullo stesso movimento e non serve pareggiare. Se ti accorgi che la reggi bene, aggiungi la quarta."},
     {n:"Croci manubri piane",p:"4×10–12",r:"75\"",
-      h:"PETTO SENZA GOMITO — l'unico esercizio che carica il pettorale chiedendo zero al tricipite. Braccia a 45–60° dal tronco, MAI a 90°: è lì che la spalla soffriva. Gomiti fissi a 15–20°, scapole retratte e depresse, 1\" di pausa in basso. Chiudi pensando ai gomiti, non alle mani. La serie finisce quando perdi la posizione scapolare. Alternative: floor flye se la spalla tira in basso, croci al TRX se la panca è scomoda — lì si progredisce con l'angolo del corpo, non col peso."},
+      h:"PETTO SENZA GOMITO — l'unico esercizio che carica il pettorale chiedendo zero al tricipite, e l'unico che prende la parte centrale. Braccia a 45–60° dal tronco, MAI a 90°: è lì che la spalla soffriva. Gomiti fissi a 15–20°, scapole retratte e depresse, 1\" di pausa in basso. Chiudi pensando ai gomiti, non alle mani. La serie finisce quando perdi la posizione scapolare. Alternative: floor flye se la spalla tira in basso, croci al TRX se la panca è scomoda — lì si progredisce con l'angolo del corpo, non col peso."},
     {g:"B1",n:"Rear delt row",p:"4×12–15",r:"45\" poi B2",
-      h:"Gomiti larghi e alti, tira verso la parte alta del petto. Guida col gomito, non con la mano. NON retrarre le scapole: qui deve muoversi solo l'omero. 8–10 kg: la leva è corta, con 4–6 non senti niente."},
+      h:"Manubri qui, EZ nell'altro: nessun disco da cambiare. Gomiti larghi e alti, tira verso la parte alta del petto. Guida col gomito, non con la mano. NON retrarre le scapole: deve muoversi solo l'omero. 8–10 kg: la leva è corta, con 4–6 non senti niente."},
     {g:"B2",n:"Reverse curl EZ",p:"3×10–12",r:"45\" poi B1",
-      h:"Brachiale e brachioradiale, che le prese supine lasciano indietro. Il brachiale sta sotto il bicipite e spingendolo su aumenta lo spessore del braccio."}
+      h:"Brachiale e brachioradiale, che le prese supine lasciano indietro. Il brachiale sta sotto il bicipite e spingendolo su aumenta lo spessore del braccio."},
+    {n:"Reverse wrist curl EZ",p:"3×15–20",r:"60\"",
+      h:"ESTENSORI DEL POLSO — l'unico controbilanciamento della scheda: trazioni, dead hang e prese sono tutte flessione. Avambracci appoggiati sulle cosce o sulla panca, palmi in giù, polsi oltre il bordo: si muove SOLO il polso, niente slancio col gomito. PARTI COL BILANCIERE SCARICO e sali di 1 kg per volta. Stessa barra del reverse curl, lo fai subito dopo senza spostarti. Le tre soglie valgono qui più che altrove, perché è l'esercizio più diretto sul tessuto che a dicembre ti dava fastidio: fino a 3/10 durante, al basale entro 24 ore, nessun peggioramento tra una seduta e l'altra. SE IL GOMITO RICOMINCIA A PARLARE, questo è il primo indiziato: prima di toglierlo prova la versione senza presa — peso appeso a una fettuccia sul dorso della mano, dita rilassate — che distribuisce il carico invece di concentrarlo sull'ECR."},
+    {n:"Curl panca inclinata",p:"3×8–12/lato · panca 45°",r:"60\"",
+      h:"UN BRACCIO ALLA VOLTA, SINISTRO PRIMA — poi sul destro fai lo STESSO numero di ripetizioni, non il massimo. Se il forte tira sempre al massimo il divario non si chiude mai. Il peso lo detta il sinistro: quando arriva a 12, +1 kg e riparti da 8. Braccio dietro il tronco, gomito fermo, non distendere fino in fondo nell'ultima ripetizione. Se tra sei settimane il divario è ancora lì, aggiungiamo una quarta serie solo per il sinistro."}
   ]);
 }
 
@@ -378,6 +398,8 @@ function mobilityWalk(){
 }
 
 const DAILY=[
+  {n:"Estensione dita con elastico",p:"2× al giorno · 15–25",
+    h:"ALLA SCRIVANIA, non in seduta. Elastico intorno a tutte e cinque le dita, apri e chiudi lento fino a bruciore leggero, mai a cedimento. È il movimento più trascurato di tutta la scheda: trazioni, dead hang e prese sono tutte flessione, e gli estensori delle dita non li allena nient'altro. Complementare al reverse wrist curl, non alternativo: quello carica l'estensione del POLSO, questo l'estensione delle DITA. Due minuti, e l'elastico può stare sul tavolo dove passi le tue otto ore."},
   {n:"90/90 con lift-off",p:"3×5/lato · tenuta 5\"",
     h:"Il più completo per l'anca: rotazione interna ed esterna sotto controllo attivo."},
   {n:"Standing fire hydrant",p:"3×8/lato",
@@ -463,6 +485,44 @@ async function load(){
   if(best) S=Object.assign(S,best);
   if(!S.started) S.started=todayISO();
   if(!S.hist) S.hist={};
+  migrateHist();
+}
+
+/* I nomi degli esercizi sono la chiave dello storico carichi. Quando un esercizio
+   viene rinominato o due vengono fusi in uno, lo storico va spostato una volta sola. */
+const HIST_MIGRATIONS=[
+  [["Lateral raise A","Lateral raise B","Lateral raise · Lun","Lateral raise · Ven"],"Lateral raise"],
+  [["Panca inclinata 30° · A pesante","Panca inclinata 30° · B volume",
+    "Panca inclinata 30° · Lun pesante","Panca inclinata 30° · Ven volume"],"Panca inclinata 30°"],
+  [["Trazioni neutre · A","Trazioni neutre · B"],"Trazioni neutre"],
+  [["Chest-supported row · A","Chest-supported row · B"],"Chest-supported row"],
+  [["Shoulder press 60° · A","Shoulder press 60° · B"],"Shoulder press 60°"],
+  [["Curl panca inclinata · C"],"Curl panca inclinata"],
+  [["Reverse curl EZ · C"],"Reverse curl EZ"],
+  [["Copenhagen · A","Copenhagen · B"],"Copenhagen"],
+  [["Croci manubri"],"Croci manubri piane"]
+];
+function migrateHist(){
+  if(S.histMigrated) return;
+  const H=S.hist||{};
+  HIST_MIGRATIONS.forEach(function(m){
+    const from=m[0], to=m[1];
+    let moved=(H[to]||[]).slice();
+    let found=false;
+    from.forEach(function(k){
+      if(k===to||!H[k]) return;
+      moved=moved.concat(H[k]);
+      delete H[k];
+      found=true;
+    });
+    if(!found) return;
+    /* due serie dello stesso movimento vanno rifuse in ordine di data */
+    moved.sort(function(a,b){ return String(a.d)<String(b.d)?-1:(String(a.d)>String(b.d)?1:0) });
+    H[to]=moved;
+  });
+  S.hist=H;
+  S.histMigrated=true;
+  dirty=true;
 }
 let dirty=false, saving=false, lastSaved=null, hostOK=true;
 
@@ -730,6 +790,15 @@ function viewGuide(){
      'riparti dal fondo del range.</p>'+
      '<p>Segni ogni serie. Ogni settimana c\'è una sola domanda, e vale per ogni riga della scheda: '+
      '<b>ho battuto la settimana scorsa?</b> Se no, perché — dormito poco, mangiato poco, carico salito troppo in fretta?</p>'+
+     '<h5>I tuoi incrementi</h5>'+
+     '<p>Hai dischi da 0,5 · 1 · 2 kg, e vanno su <b>due lati</b>. Usa sempre il più piccolo disponibile: '+
+     'con i dischi da 0,5 progredisci per un anno senza mai fare un salto brutale.</p>'+
+     '<table><tr><th>Attrezzo</th><th>Minimo</th><th>Secondo gradino</th></tr>'+
+     '<tr><td>Bilanciere — squat, RDL, tenuta</td><td>+1 kg (0,5 per lato)</td><td>+2 kg</td></tr>'+
+     '<tr><td>Manubri — panca, croci, lateral, flessore</td><td>+1 kg per manubrio</td><td>+2 kg per manubrio</td></tr></table>'+
+     '<p>Sui <b>lateral</b> il minimo è +1 kg per manubrio, che a 7 kg è il 14%: lì sono le ripetizioni '+
+     'a fare il lavoro, e saltare il passaggio 12 → 16 significa restare fermi per mesi. '+
+     'Sullo squat +2 kg su 26 è l\'8%, molto più gestibile.</p>'+
      '<h5>L\'unica eccezione</h5>'+
      '<p>Sui multiarticolari — squat, panca, trazioni, RDL — fermati una o due ripetizioni prima del cedimento. '+
      'Sugli isolamenti l\'ultima serie puoi tirarla fino a dove la tecnica regge. '+
@@ -739,7 +808,8 @@ function viewGuide(){
      '<h5>Quando aggiungere volume</h5>'+
      '<p>Il volume è una leva da tirare quando ti fermi, non una tassa da pagare subito. '+
      'Se un gruppo si blocca per un mese mentre il resto sale, aggiungi serie <b>a quel gruppo</b>. '+
-     'Le prime quattro in riserva sono le alzate laterali del mercoledì.</p>'+
+     'Le prime in riserva sono quattro alzate laterali da mettere il mercoledì, '+
+     'e la quarta serie di panca il venerdì.</p>'+
      '</div></details>';
   h+='<details><summary>Segnali · ginocchio e gomito</summary><div class="body">'+
      '<h5>Le tre soglie</h5><ul>'+
